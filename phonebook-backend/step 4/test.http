@@ -1,0 +1,32 @@
+### Get all persons
+GET http://localhost:3004/api/persons
+
+### Get person with ID 1
+GET http://localhost:3004/api/persons/1
+
+### Get person with ID 2
+GET http://localhost:3004/api/persons/2
+
+### Get person with ID 3
+GET http://localhost:3004/api/persons/3
+
+### Get person with ID 4
+GET http://localhost:3004/api/persons/4
+
+### Get person with ID 5
+GET http://localhost:3004/api/persons/5
+
+### Get phonebook info
+GET http://localhost:3004/info
+
+### Delete person with ID 5
+DELETE http://localhost:3004/api/persons/5
+
+### Delete person with ID 2
+DELETE http://localhost:3004/api/persons/2
+
+### Try to delete non-existent person (should return 404)
+DELETE http://localhost:3004/api/persons/999
+
+### Get all persons after deletion (to verify changes)
+GET http://localhost:3004/
